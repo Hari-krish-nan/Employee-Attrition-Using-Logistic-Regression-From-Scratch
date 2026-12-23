@@ -11,3 +11,9 @@ Binary logistic regression implemented in NumPy using explicit matrix operations
 ## Setup & Notes
 - Place `WA_Fn-UseC_-HR-Employee-Attrition.csv` locally (excluded via `.gitignore`).
 - Run the notebook cells in order to reproduce coefficients, threshold tuning, and plots[cite: 4].
+
+## Coursework Appendage: Logistic Regression from Scratch
+
+* **Context:** Machine learning assignment implementing binary classification without high-level modeling wrappers built as part of B.Tech Computer Science coursework at Federal Institute of Science and Technology (FISAT).
+* **Scope & Implementation:** Implemented vectorized logistic regression in NumPy, including forward/backward computation and gradient-based optimization, then extended the baseline with decision threshold tuning and error analysis.
+* **Key Takeaways:** Gained hands-on clarity on matrix vectorization, probability calibration via threshold selection, and diagnosing false positives/false negatives through error analysis.
